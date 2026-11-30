@@ -2,7 +2,8 @@
 branch: feat/bridge-a2a-inbox
 pr: pendente
 date: 2026-11-30
-reviewed_diff_sha256: pendente
+reviewed_diff_sha256: 937be749f6babdb48c000a3d184986141328feb806e87cb552919de57d4448e2
+reviewed_code_sha256: d84ccff435ddda7b24a3a57e3e1eefc1914b1a5782458941a09ef25c1732665d
 findings_total: 13
 findings_real: 13
 findings_blocking: 9
